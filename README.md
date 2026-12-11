@@ -106,7 +106,6 @@ Please use the [bug report template](https://github.com/BrethofAI/brethof-voice/
 
 - **[awesome-local-ai](https://github.com/BrethofAI/awesome-local-ai)** — Curated list of AI tools that run 100% on your machine.
 - **[awesome-private-ai](https://github.com/BrethofAI/awesome-private-ai)** — Privacy-first AI more broadly.
-- **[awesome-ai-minefield](https://github.com/BrethofAI/awesome-ai-minefield)** — AI model + tool licence receipts so you can ship without lawyering up.
 - **[brethof-mind](https://github.com/BrethofAI/brethof-mind)** — SurrealDB-backed long-term memory system for Claude Code (open source, MIT).
 
 ## License
